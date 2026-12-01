@@ -2,9 +2,9 @@
   "fuente": "f.bcra.tc-valuacion-diaria",
   "unidad": "pesos actuales por dólar",
   "frecuencia": "mensual",
-  "snapshot": "snapshots/f.bcra.tc-valuacion-diaria/2026-11-13",
-  "descargado": "2026-11-13T21:27:44Z",
-  "sha256": "c7ca305f11292dec4e804450a7dbd4599d3eb3485a651fd9379123909da2641e",
+  "snapshot": "snapshots/f.bcra.tc-valuacion-diaria/2026-12-01",
+  "descargado": "2026-12-01T21:27:55Z",
+  "sha256": "22a3997604795eedf8487a383995210db38945c3c321b2e3e49029ab62e829b3",
   "observaciones": 284,
   "desde": "2003-02-01",
   "hasta": "2026-09-01"
