@@ -64,9 +64,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). PIB nominal en pesos, variante «cada-base-trimestral». Versión de datos 2026-11-07. https://vaiven.argentino.workers.dev/series/pib-nominal/cada-base-trimestral/",
-  "version_datos": "2026-11-07T07:38:15Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). PIB nominal en pesos, variante «cada-base-trimestral». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/pib-nominal/cada-base-trimestral/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["1993-01", 53156.72353],
     ["1993-04", 60313.81981],

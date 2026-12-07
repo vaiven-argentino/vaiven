@@ -82,9 +82,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Tasa de desocupación, variante «gba». Versión de datos 2026-11-07. https://vaiven.argentino.workers.dev/series/desocupacion/gba/",
-  "version_datos": "2026-11-07T07:25:59Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). Tasa de desocupación, variante «gba». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/desocupacion/gba/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["1974-05", 4.2],
     ["1974-11", 2.5],

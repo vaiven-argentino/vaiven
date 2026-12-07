@@ -54,9 +54,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Tasa de interés pasiva, variante «badlar». Versión de datos 2026-11-13. https://vaiven.argentino.workers.dev/series/tasa-pasiva/badlar/",
-  "version_datos": "2026-11-13T21:23:46Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). Tasa de interés pasiva, variante «badlar». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/tasa-pasiva/badlar/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["1999-01", 10.9554583],
     ["1999-02", 8.92434047],

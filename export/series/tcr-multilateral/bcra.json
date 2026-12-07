@@ -103,9 +103,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Tipo de cambio real multilateral, variante «bcra». Versión de datos 2026-11-11. https://vaiven.argentino.workers.dev/series/tcr-multilateral/",
-  "version_datos": "2026-11-11T22:35:39Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). Tipo de cambio real multilateral, variante «bcra». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/tcr-multilateral/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["1991-01", 109.1230511],
     ["1991-02", 127.1008074],

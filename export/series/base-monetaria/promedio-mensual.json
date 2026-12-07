@@ -122,9 +122,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Base monetaria, variante «promedio-mensual». Versión de datos 2026-11-07. https://vaiven.argentino.workers.dev/series/base-monetaria/promedio-mensual/",
-  "version_datos": "2026-11-07T07:43:45Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). Base monetaria, variante «promedio-mensual». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/base-monetaria/promedio-mensual/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["2003-01", 37409.12161],
     ["2003-02", 37234.36643],

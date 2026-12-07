@@ -64,9 +64,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). PIB nominal en pesos, variante «retropolada-trimestral». Versión de datos 2026-11-07. https://vaiven.argentino.workers.dev/series/pib-nominal/retropolada-trimestral/",
-  "version_datos": "2026-11-07T07:25:59Z",
-  "desactualizada_desde": null,
+  "cita": "Vaivén (2026). PIB nominal en pesos, variante «retropolada-trimestral». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/pib-nominal/retropolada-trimestral/",
+  "version_datos": "2026-12-07T21:23:47Z",
+  "desactualizada_desde": "2026-12-07",
   "datos": [
     ["1993-01", 57606.41798],
     ["1993-04", 65362.62741],
