@@ -106,9 +106,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Saldo comercial, variante «mensual». Versión de datos 2026-12-07. https://vaiven.argentino.workers.dev/series/saldo-comercial/mensual/",
-  "version_datos": "2026-12-07T21:23:47Z",
-  "desactualizada_desde": "2026-12-07",
+  "cita": "Vaivén (2026). Saldo comercial, variante «mensual». Versión de datos 2026-12-11. https://vaiven.argentino.workers.dev/series/saldo-comercial/mensual/",
+  "version_datos": "2026-12-11T21:23:45Z",
+  "desactualizada_desde": null,
   "datos": [
     ["1992-01", -177.148033],
     ["1992-02", -62.290843],
