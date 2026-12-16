@@ -2,10 +2,10 @@
   "fuente": "f.ocde.ipc-eeuu",
   "unidad": "índice 2015 = 100",
   "frecuencia": "mensual",
-  "snapshot": "snapshots/f.ocde.ipc-eeuu/2026-12-15",
-  "descargado": "2026-12-15T21:29:40Z",
-  "sha256": "01ebc2f438e8de7c2c3bc9b24df807b9b512b217f318de396343fbad0268695a",
-  "observaciones": 801,
+  "snapshot": "snapshots/f.ocde.ipc-eeuu/2026-12-16",
+  "descargado": "2026-12-16T21:24:43Z",
+  "sha256": "e8cd07974c9bf1189e90a10220de7a899e229352a86186e68bb9056a3b29d4f7",
+  "observaciones": 802,
   "desde": "1960-01-01",
-  "hasta": "2026-10-01"
+  "hasta": "2026-11-01"
 }

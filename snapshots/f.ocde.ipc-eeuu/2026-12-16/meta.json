@@ -1,0 +1,15 @@
+{
+  "fuente": "f.ocde.ipc-eeuu",
+  "descargado": "2026-12-16T21:24:43Z",
+  "sha256": "e8cd07974c9bf1189e90a10220de7a899e229352a86186e68bb9056a3b29d4f7",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "datos.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/USA.M.N.CPI.IX._T.N._Z?startPeriod=1960-01&format=csvfilewithlabels",
+      "bytes": 248145,
+      "sha256": "ebff537830e96111a3226f30be4caabdc282d07ca2678448ba6110cecba720a6"
+    }
+  ]
+}
