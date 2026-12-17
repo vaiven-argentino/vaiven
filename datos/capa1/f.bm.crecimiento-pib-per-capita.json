@@ -2,9 +2,9 @@
   "fuente": "f.bm.crecimiento-pib-per-capita",
   "unidad": "variación % anual",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bm.crecimiento-pib-per-capita/2026-11-12",
-  "descargado": "2026-11-12T21:34:39Z",
-  "sha256": "6474e64837ed1e0552bb277c62448286419942a16c6cde71157468669ff7db0b",
+  "snapshot": "snapshots/f.bm.crecimiento-pib-per-capita/2026-12-17",
+  "descargado": "2026-12-17T21:25:48Z",
+  "sha256": "a37187e2bc63d3715be6e1c2bd887bad6b664645c52fd173dedc6070172bc0e2",
   "observaciones": 1235,
   "paises": [
     "ARG",

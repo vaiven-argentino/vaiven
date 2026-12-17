@@ -42,9 +42,9 @@
     }
   ],
   "licencia": "CC-BY-4.0",
-  "cita": "Vaivén (2026). Población, variante «banco-mundial». Versión de datos 2026-12-16. https://vaiven.argentino.workers.dev/series/poblacion/",
-  "version_datos": "2026-12-16T21:23:51Z",
-  "desactualizada_desde": "2026-12-16",
+  "cita": "Vaivén (2026). Población, variante «banco-mundial». Versión de datos 2026-12-17. https://vaiven.argentino.workers.dev/series/poblacion/",
+  "version_datos": "2026-12-17T21:24:07Z",
+  "desactualizada_desde": null,
   "datos": [
     ["1970", 23878327.0],
     ["1971", 24257208.0],

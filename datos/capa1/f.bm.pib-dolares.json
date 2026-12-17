@@ -2,9 +2,9 @@
   "fuente": "f.bm.pib-dolares",
   "unidad": "dólares corrientes",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bm.pib-dolares/2026-11-11",
-  "descargado": "2026-11-11T21:24:45Z",
-  "sha256": "4278e6cf5c634b29e290a56d87da974841d6a0ce219201111d20d702f5ff9241",
+  "snapshot": "snapshots/f.bm.pib-dolares/2026-12-17",
+  "descargado": "2026-12-17T21:29:20Z",
+  "sha256": "b87f645be478eaa14d9945d469f1744dee9fb79db2a231454f2b44ba5353ea1d",
   "observaciones": 66,
   "desde": "1960-01-01",
   "hasta": "2025-01-01"

@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bm.deuda-externa-privada",
+  "descargado": "2026-12-17T21:25:18Z",
+  "sha256": "2669cf52f1e106b5ecce04f6325ab8c29c5c7dcb745ad87fa8d7dd2f029bbe2f",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://api.worldbank.org/v2/country/ARG/indicator/DT.DOD.DPNG.CD?format=json&per_page=20000",
+      "bytes": 16834,
+      "sha256": "d06d779bb61ae30933660399a9d841ef6de9f5ad1431d4f446d213057c58a830"
+    }
+  ]
+}

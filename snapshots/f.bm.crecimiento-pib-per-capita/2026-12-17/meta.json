@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bm.crecimiento-pib-per-capita",
+  "descargado": "2026-12-17T21:25:48Z",
+  "sha256": "a37187e2bc63d3715be6e1c2bd887bad6b664645c52fd173dedc6070172bc0e2",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://api.worldbank.org/v2/country/ARG;USA;CHN;MEX;BRA;BOL;CHL;COL;ECU;GUY;PRY;PER;SUR;URY;VEN;WLD;LCN;EUU;EMU/indicator/NY.GDP.PCAP.KD.ZG?format=json&per_page=20000",
+      "bytes": 284518,
+      "sha256": "f5686bfc1ca022c622d67d72ed5366567fdb2c157710d996c2e5ba592cd33e7f"
+    }
+  ]
+}

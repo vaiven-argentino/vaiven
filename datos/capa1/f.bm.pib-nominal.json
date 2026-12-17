@@ -2,9 +2,9 @@
   "fuente": "f.bm.pib-nominal",
   "unidad": "pesos actuales",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bm.pib-nominal/2026-11-13",
-  "descargado": "2026-11-13T21:28:42Z",
-  "sha256": "59588c552a94cfd1cd16340d9ce3ca287c5537625d4feb5c4943a7761778d193",
+  "snapshot": "snapshots/f.bm.pib-nominal/2026-12-17",
+  "descargado": "2026-12-17T21:29:16Z",
+  "sha256": "e5db89103a787b3ac39aff30a0cfa8f191bec2649e5fe81c34911b1322b8c915",
   "observaciones": 66,
   "desde": "1960-01-01",
   "hasta": "2025-01-01"

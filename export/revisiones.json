@@ -1,5 +1,176 @@
 [
   {
+    "version_datos": "2026-12-17T21:24:07Z",
+    "variante": "int-pib-per-capita.banco-mundial",
+    "umbral_pct": 5,
+    "cambios": [
+      {
+        "fecha": "EMU 2008",
+        "anterior": -0.04321050235,
+        "nuevo": -0.03975772002,
+        "variacion_pct": -7.990609
+      },
+      {
+        "fecha": "EMU 2013",
+        "anterior": -0.2808014186,
+        "nuevo": -0.2201002175,
+        "variacion_pct": -21.617128
+      },
+      {
+        "fecha": "EMU 2023",
+        "anterior": 0.02486486563,
+        "nuevo": -0.05888983541,
+        "variacion_pct": -336.839548
+      },
+      {
+        "fecha": "EMU 2024",
+        "anterior": 0.545219642,
+        "nuevo": 0.8372535346,
+        "variacion_pct": 53.562614
+      },
+      {
+        "fecha": "EMU 2025",
+        "anterior": 1.111077316,
+        "nuevo": 0.9171798155,
+        "variacion_pct": -17.451306
+      },
+      {
+        "fecha": "EUU 2013",
+        "anterior": -0.11345401,
+        "nuevo": -0.06064982665,
+        "variacion_pct": -46.542368
+      },
+      {
+        "fecha": "EUU 2023",
+        "anterior": 0.05899846549,
+        "nuevo": 0.01580194941,
+        "variacion_pct": -73.216338
+      },
+      {
+        "fecha": "EUU 2024",
+        "anterior": 0.7878189115,
+        "nuevo": 1.097040683,
+        "variacion_pct": 39.250362
+      },
+      {
+        "fecha": "EUU 2025",
+        "anterior": 1.33556083,
+        "nuevo": 1.182240931,
+        "variacion_pct": -11.479814
+      },
+      {
+        "fecha": "MEX 2024",
+        "anterior": 0.4821806504,
+        "nuevo": 0.5906026199,
+        "variacion_pct": 22.485757
+      },
+      {
+        "fecha": "MEX 2025",
+        "anterior": -0.2659163445,
+        "nuevo": -0.3300399956,
+        "variacion_pct": 24.11422
+      },
+      {
+        "fecha": "SUR 2024",
+        "anterior": 0.8319046088,
+        "nuevo": 0.161834468,
+        "variacion_pct": -80.546511
+      },
+      {
+        "fecha": "SUR 2025",
+        "anterior": 0.9296001415,
+        "nuevo": 3.128881179,
+        "variacion_pct": 236.583552
+      },
+      {
+        "fecha": "WLD 1980",
+        "anterior": 0.03615910668,
+        "nuevo": 0.02925104181,
+        "variacion_pct": -19.104634
+      }
+    ]
+  },
+  {
+    "version_datos": "2026-12-17T21:24:07Z",
+    "variante": "int-pib.banco-mundial",
+    "umbral_pct": 5,
+    "cambios": [
+      {
+        "fecha": "EMU 2013",
+        "anterior": -0.1683223371,
+        "nuevo": -0.1122445595,
+        "variacion_pct": -33.315708
+      },
+      {
+        "fecha": "EMU 2024",
+        "anterior": 0.9387072639,
+        "nuevo": 1.277951558,
+        "variacion_pct": 36.139519
+      },
+      {
+        "fecha": "EMU 2025",
+        "anterior": 1.411072423,
+        "nuevo": 1.228478504,
+        "variacion_pct": -12.940081
+      },
+      {
+        "fecha": "EUU 2013",
+        "anterior": -0.03303725596,
+        "nuevo": 0.01610690232,
+        "variacion_pct": -148.753753
+      },
+      {
+        "fecha": "EUU 2024",
+        "anterior": 1.086578856,
+        "nuevo": 1.434244259,
+        "variacion_pct": 31.996334
+      },
+      {
+        "fecha": "EUU 2025",
+        "anterior": 1.537954348,
+        "nuevo": 1.399169191,
+        "variacion_pct": -9.02401
+      },
+      {
+        "fecha": "MEX 2024",
+        "anterior": 1.350576314,
+        "nuevo": 1.459935297,
+        "variacion_pct": 8.097209
+      },
+      {
+        "fecha": "MEX 2025",
+        "anterior": 0.5616834561,
+        "nuevo": 0.4970277029,
+        "variacion_pct": -11.511066
+      },
+      {
+        "fecha": "SUR 2024",
+        "anterior": 1.720957491,
+        "nuevo": 1.044979223,
+        "variacion_pct": -39.279196
+      },
+      {
+        "fecha": "SUR 2025",
+        "anterior": 1.791691532,
+        "nuevo": 4.009757755,
+        "variacion_pct": 123.797327
+      }
+    ]
+  },
+  {
+    "version_datos": "2026-12-17T21:24:07Z",
+    "variante": "pib-dolares.banco-mundial",
+    "umbral_pct": 0.5,
+    "cambios": [
+      {
+        "fecha": "2023",
+        "anterior": 649461.688,
+        "nuevo": 654652.8739,
+        "variacion_pct": 0.799306
+      }
+    ]
+  },
+  {
     "version_datos": "2026-11-16T21:23:47Z",
     "variante": "agregados.m1",
     "umbral_pct": 0.5,

@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bm.deuda-externa-publica",
+  "descargado": "2026-12-17T21:25:01Z",
+  "sha256": "35d1f774b51da28f86b7bac9f89f2a2afc41fcd7f24afd6d739695675b349350",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://api.worldbank.org/v2/country/ARG/indicator/DT.DOD.DPPG.CD?format=json&per_page=20000",
+      "bytes": 17551,
+      "sha256": "2f0349f13f043c7a10d88f393d28ad46dec9ab1eddc5f583a1299cb10f48d1af"
+    }
+  ]
+}

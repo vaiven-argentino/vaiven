@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bm.poblacion",
+  "descargado": "2026-12-17T21:29:21Z",
+  "sha256": "7e723e1dbb50ae9ce6160d6d4cc2f37b4b4362bbca840841158b393c3ee9ab97",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://api.worldbank.org/v2/country/ARG/indicator/SP.POP.TOTL?format=json&per_page=20000",
+      "bytes": 13162,
+      "sha256": "2c50d4db296253d277ab8dcea1121e0c8b53b083299aa2f944f93418ca14d84b"
+    }
+  ]
+}

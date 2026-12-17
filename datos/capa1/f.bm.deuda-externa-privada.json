@@ -2,9 +2,9 @@
   "fuente": "f.bm.deuda-externa-privada",
   "unidad": "US$ corrientes",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bm.deuda-externa-privada/2026-11-12",
-  "descargado": "2026-11-12T21:31:17Z",
-  "sha256": "a0fd53745f4fba314a75653544084f8cc72f89536d5a87dcc1a0b7088d91656a",
+  "snapshot": "snapshots/f.bm.deuda-externa-privada/2026-12-17",
+  "descargado": "2026-12-17T21:25:18Z",
+  "sha256": "2669cf52f1e106b5ecce04f6325ab8c29c5c7dcb745ad87fa8d7dd2f029bbe2f",
   "observaciones": 56,
   "desde": "1970-01-01",
   "hasta": "2025-01-01"

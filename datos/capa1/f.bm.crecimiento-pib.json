@@ -2,9 +2,9 @@
   "fuente": "f.bm.crecimiento-pib",
   "unidad": "variación % anual",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bm.crecimiento-pib/2026-11-11",
-  "descargado": "2026-11-11T21:24:12Z",
-  "sha256": "1619dab06b65d8a0c33020cb5a6eb78e4323ab9e12d997fd6131a342451fc812",
+  "snapshot": "snapshots/f.bm.crecimiento-pib/2026-12-17",
+  "descargado": "2026-12-17T21:26:35Z",
+  "sha256": "7c80a4d3e6255ec40909b46778a9153cb7af6e07b4fbbb4eb545295e9157a38e",
   "observaciones": 1235,
   "paises": [
     "ARG",
