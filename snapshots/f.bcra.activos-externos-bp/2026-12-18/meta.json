@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bcra.activos-externos-bp",
+  "descargado": "2026-12-18T21:24:11Z",
+  "sha256": "8a8c611c190069adae0eb60cea4af3474d68df23874d90047d1857a2c37a1a03",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=336.1_ACTIVOS_SEGOS__27&format=json&limit=5000&start=0&metadata=full",
+      "bytes": 3780,
+      "sha256": "9caa8e8ab7dd8fbc38ee8a192161e4bc11f9e79338d8d59ceddfc801a8f71b20"
+    }
+  ]
+}

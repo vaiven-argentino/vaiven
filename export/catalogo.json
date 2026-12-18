@@ -1,5 +1,5 @@
 {
-  "version_datos": "2026-12-17T21:24:07Z",
+  "version_datos": "2026-12-18T21:23:51Z",
   "series": [
     {
       "id": "agregados",
@@ -1187,7 +1187,7 @@
           "frecuencia": "mensual",
           "cobertura": {
             "desde": "1994-07",
-            "hasta": "2026-09"
+            "hasta": "2026-10"
           },
           "frecuencia_primer_dato": "mensual",
           "frecuencia_ultimo_dato": "mensual",

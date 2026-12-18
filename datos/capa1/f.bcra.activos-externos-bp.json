@@ -2,9 +2,9 @@
   "fuente": "f.bcra.activos-externos-bp",
   "unidad": "millones de US$",
   "frecuencia": "anual",
-  "snapshot": "snapshots/f.bcra.activos-externos-bp/2026-11-13",
-  "descargado": "2026-11-13T21:25:45Z",
-  "sha256": "5f27bdaec5ebbd49b5b62a26aa73f6be791d501f1b00cf97b504e8923c39d8d1",
+  "snapshot": "snapshots/f.bcra.activos-externos-bp/2026-12-18",
+  "descargado": "2026-12-18T21:24:11Z",
+  "sha256": "8a8c611c190069adae0eb60cea4af3474d68df23874d90047d1857a2c37a1a03",
   "observaciones": 19,
   "desde": "1991-01-01",
   "hasta": "2009-01-01"

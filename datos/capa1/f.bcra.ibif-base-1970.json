@@ -2,9 +2,9 @@
   "fuente": "f.bcra.ibif-base-1970",
   "unidad": "millones de pesos de 1970",
   "frecuencia": "trimestral",
-  "snapshot": "snapshots/f.bcra.ibif-base-1970/2026-11-13",
-  "descargado": "2026-11-13T21:27:16Z",
-  "sha256": "0782fc3957add4167de5acdc1ccd75eb70c52b864cd7fbd0c0ebbe737f75918c",
+  "snapshot": "snapshots/f.bcra.ibif-base-1970/2026-12-18",
+  "descargado": "2026-12-18T21:24:17Z",
+  "sha256": "5895c2d431a259656949028fc8052a56e8524cbd7e179333dccf3986a7c3bc31",
   "observaciones": 44,
   "desde": "1970-01-01",
   "hasta": "1980-10-01"

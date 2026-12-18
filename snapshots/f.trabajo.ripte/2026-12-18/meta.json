@@ -1,0 +1,15 @@
+{
+  "fuente": "f.trabajo.ripte",
+  "descargado": "2026-12-18T21:24:36Z",
+  "sha256": "fbe2bcda1971d5b29333d1f955c87a521b1118cbd36fc3303b90d44464d5640d",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "distribucion.csv",
+      "url": "https://infra.datos.gob.ar/catalog/sspm/dataset/158/distribution/158.1/download/remuneracion-imponible-promedio-trabajadores-estables-ripte-total-pais-pesos-serie-mensual.csv",
+      "bytes": 7480,
+      "sha256": "27f02388fc44e2d3aaba2458faf06cf7176af0812c683251b1e230611153700b"
+    }
+  ]
+}

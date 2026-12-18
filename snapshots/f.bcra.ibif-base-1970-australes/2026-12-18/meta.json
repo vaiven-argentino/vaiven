@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bcra.ibif-base-1970-australes",
+  "descargado": "2026-12-18T21:24:18Z",
+  "sha256": "402760a012a7b3885ad3f1d2681cb40256112a4e1e2fff162c59d5e766c4be86",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=201.1_I_AUSTRLES_1970_0_14&format=json&limit=5000&start=0&metadata=full",
+      "bytes": 4337,
+      "sha256": "1869fed7ebbdd6952ae77bd8b593f5b302e0cf3f46f5104eb33e364bb678e488"
+    }
+  ]
+}

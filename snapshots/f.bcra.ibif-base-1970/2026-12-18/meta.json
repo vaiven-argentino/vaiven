@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bcra.ibif-base-1970",
+  "descargado": "2026-12-18T21:24:17Z",
+  "sha256": "5895c2d431a259656949028fc8052a56e8524cbd7e179333dccf3986a7c3bc31",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=266.1_IBIF_1970_0_4&format=json&limit=5000&start=0&metadata=full",
+      "bytes": 4304,
+      "sha256": "7cb4ad86808fa4d89c92e2fa99160280ca47c58377055e59ba7ae8bcf9f836a2"
+    }
+  ]
+}

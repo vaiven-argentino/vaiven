@@ -1,0 +1,15 @@
+{
+  "fuente": "f.bcra.pib-base-1986",
+  "descargado": "2026-12-18T21:24:27Z",
+  "sha256": "ebd18629da251411704da57767b3be52eb2762bf913bec9ad9af352eb642abc7",
+  "licencia": "CC-BY-4.0",
+  "redistribuible": true,
+  "archivos": [
+    {
+      "nombre": "pagina-001.json",
+      "url": "https://apis.datos.gob.ar/series/api/series/?ids=255.1_PTOTAL_PM_1986_0_12&format=json&limit=5000&start=0&metadata=full",
+      "bytes": 4988,
+      "sha256": "810bbadf3dafb1c414ddef35e13753a7f62368734d5c98bf02d6221e5693776c"
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "fuente": "f.bcra.ibif-base-1970-australes",
   "unidad": "australes a precios de 1970",
   "frecuencia": "trimestral",
-  "snapshot": "snapshots/f.bcra.ibif-base-1970-australes/2026-11-13",
-  "descargado": "2026-11-13T21:27:18Z",
-  "sha256": "cab58fb8aec6bbdd2627b88001163d760c33804d7191e7d25a7bc82de2567163",
+  "snapshot": "snapshots/f.bcra.ibif-base-1970-australes/2026-12-18",
+  "descargado": "2026-12-18T21:24:18Z",
+  "sha256": "402760a012a7b3885ad3f1d2681cb40256112a4e1e2fff162c59d5e766c4be86",
   "observaciones": 44,
   "desde": "1980-01-01",
   "hasta": "1990-10-01"
